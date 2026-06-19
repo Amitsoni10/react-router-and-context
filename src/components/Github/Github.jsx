@@ -13,9 +13,9 @@ function Github() {
   // }, [])
 
   return (
-    <div className="flex justify-start gap-4  m-4 bg-blue-50 text-white p-4 text-3xl">
+    <div className="flex justify-start gap-4  m-4 bg-blue-50 dark:bg-gray-800 text-white p-4 text-3xl">
       <img src={data.avatar_url} alt="Git picture" width={300} />
-      <div className="flex flex-col justify-items-start gap-2 font-serif text-black">
+      <div className="flex flex-col justify-items-start gap-2 font-serif text-black dark:text-gray-100">
         <span>Name: {data.name}</span>
         <span>
           Date Joined:{" "}
@@ -27,7 +27,7 @@ function Github() {
         </span>
         <span>Github followers: {data.followers}</span>
         <a
-          className="hover:text-blue-700 underline"
+          className="hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 underline"
           href={data.html_url}
           target="_blank"
         >
