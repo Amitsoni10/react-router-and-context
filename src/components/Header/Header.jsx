@@ -1,12 +1,11 @@
 import { Link, NavLink } from "react-router-dom";
 import logo from "../../assets/Logo.jpeg";
-import useTheme from "../../contexts/theme";
+import { useTheme } from "../../contexts";
 
 function Header() {
   const { themeMode, lightTheme, darkTheme } = useTheme();
   const onChangeBtn = (e) => {
     const darkModeStatus = e.currentTarget.checked;
-    console.log(darkModeStatus);
     if (darkModeStatus) {
       darkTheme();
     } else {
@@ -79,6 +78,16 @@ function Header() {
                   }
                 >
                   Contact
+                </NavLink>
+              </li>
+              <li>
+                <NavLink
+                  to="/todo"
+                  className={({ isActive }) =>
+                    `block py-2 pr-4 pl-3 ${isActive ? "text-blue-700 dark:text-blue-400" : "text-gray-700 dark:text-gray-300"} duration-200 border-b border-gray-100 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800 lg:hover:bg-transparent lg:dark:hover:bg-transparent lg:border-0 hover:text-blue-700 dark:hover:text-blue-400 lg:p-0`
+                  }
+                >
+                  Todo
                 </NavLink>
               </li>
               <li>
